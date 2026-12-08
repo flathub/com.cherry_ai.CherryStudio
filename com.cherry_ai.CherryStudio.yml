@@ -56,8 +56,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/CherryHQ/cherry-studio/releases/latest/download/Cherry-Studio-2.2.6-linux-x64.AppImage
-        sha256: a1ff8e4903dddd5f8a8b14e7e4f2c9e141f99c61f7b5fcec7d6d56b1f0a4b48b
+          https://github.com/CherryHQ/cherry-studio/releases/latest/download/Cherry-Studio-2.2.7-linux-x64.AppImage
+        sha256: 4e395bef361d5f3cec7dcc23dbc11927d6628070a105f9b3551a5c7d10994bc9
         x-checker-data:
           type: electron-updater
           url: 
@@ -67,8 +67,8 @@ modules:
         only-arches:
           - aarch64
         url: 
-          https://github.com/CherryHQ/cherry-studio/releases/latest/download/Cherry-Studio-2.2.6-linux-arm64.AppImage
-        sha256: cb19df76c2f1ea50130cc7c25a0826d3b47a13f52f3e1d3f26559f7eee56ca91
+          https://github.com/CherryHQ/cherry-studio/releases/latest/download/Cherry-Studio-2.2.7-linux-arm64.AppImage
+        sha256: c9a9f6ee37f45765ff564933c5d317e1e4eb4e8901b5afc018e74abd051b2edf
         x-checker-data:
           type: electron-updater
           url: 
