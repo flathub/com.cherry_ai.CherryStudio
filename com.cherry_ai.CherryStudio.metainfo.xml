@@ -29,8 +29,11 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="2.2.7" date="2026-12-08">
+    <release version="2.2.8" date="2026-12-10">
       <description></description>
+    </release>
+    <release version="2.2.7" date="2026-12-08">
+      <description/>
     </release>
     <release version="2.2.6" date="2026-11-30">
       <description/>
