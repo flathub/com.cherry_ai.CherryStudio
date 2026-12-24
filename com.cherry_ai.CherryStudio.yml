@@ -56,23 +56,25 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/CherryHQ/cherry-studio/releases/latest/download/Cherry-Studio-2.2.10-linux-x64.AppImage
-        sha256: 0371184b5e56c2332ee7ddb90c72a2994f7b985e788b76a5ff5748d0daf132fb
+          https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-x64.AppImage
+        sha256: 4c399f36c79060d24b32190a08c067fe3043a5981561165c07db6c47cd6294d9
         x-checker-data:
-          type: electron-updater
-          url: 
-            https://github.com/CherryHQ/cherry-studio/releases/latest/download/latest-linux.yml
+          type: github
+          repo: CherryHQ/cherry-studio
+          tag-pattern: ^v([0-9.]+)$
+          asset-name: Cherry-Studio-${version}-linux-x64.AppImage
       - type: file
         dest-filename: cherrystudio.AppImage
         only-arches:
           - aarch64
         url: 
-          https://github.com/CherryHQ/cherry-studio/releases/latest/download/Cherry-Studio-2.2.10-linux-arm64.AppImage
-        sha256: 4a9126ffddfccf0c291e43a864972d6b481bcac5bf0a40d121cb0be96c2b1f57
+          https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-arm64.AppImage
+        sha256: 71101f8da64a845264067be2db9788e5ebc9c8c2e5057091d5f031082a4400b5
         x-checker-data:
-          type: electron-updater
-          url: 
-            https://github.com/CherryHQ/cherry-studio/releases/latest/download/latest-linux-arm64.yml
+          type: github
+          repo: CherryHQ/cherry-studio
+          tag-pattern: ^v([0-9.]+)$
+          asset-name: Cherry-Studio-${version}-linux-arm64.AppImage
       - type: file
         path: run.sh
       - type: file
