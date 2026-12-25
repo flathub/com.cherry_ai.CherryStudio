@@ -56,8 +56,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-x64.AppImage
-        sha256: 4c399f36c79060d24b32190a08c067fe3043a5981561165c07db6c47cd6294d9
+          https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.AppImage
+        sha256: 90a2266e1b6a44fb379ab11bf7bc059914d01d4796efa7dab366d5057c1ef3d3
         x-checker-data:
           type: github
           repo: CherryHQ/cherry-studio
@@ -68,8 +68,8 @@ modules:
         only-arches:
           - aarch64
         url: 
-          https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-arm64.AppImage
-        sha256: 71101f8da64a845264067be2db9788e5ebc9c8c2e5057091d5f031082a4400b5
+          https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.AppImage
+        sha256: 759435bf6fa559507fc647c141371f7fefe14b4b996b813d9a7b131ae15e7457
         x-checker-data:
           type: github
           repo: CherryHQ/cherry-studio
